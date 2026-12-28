@@ -1,0 +1,38 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Partner Name Tracking</h2>
+        <h3 class="oe_slogan">Log every contact rename in the chatter (Name: old -&gt; new) using standard field tracking.</h3>
+        <div class="oe_demo oe_screenshot"><img src="banner.png" alt="Partner Name Tracking"/></div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <div class="oe_span12">
+            <p>When a contact&#x27;s name is changed, Odoo 17 keeps no trace of the old name. This module switches on Odoo&#x27;s standard field tracking for res.partner.name, so every rename made through Odoo (form, import, other modules, XML-RPC) adds a line Name: old -&gt; new to the contact&#x27;s chatter, with the user and the date.</p><p>The module is deliberately tiny: it is one line of Python (name = fields.Char(tracking=True)) plus tests. It exists so you do not have to carry that line in a bigger custom module.</p>
+            <h3>Features</h3>
+            <ul>
+                <li>Old and new name of every rename, in the contact chatter, with author and date.</li>
+                <li>Uses mail.tracking.value, so renames are searchable and reportable like any tracked field.</li>
+                <li>Creating a contact logs no rename; writing the same name again logs nothing.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3 class="oe_slogan">Rename shown in the contact chatter</h3>
+            <div class="oe_demo oe_screenshot"><img src="screenshot_1.png" alt="Rename shown in the contact chatter"/></div>
+        </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <div class="oe_span12">
+            <p>Odoo 17.0 Community. Depends on: mail, contacts (Odoo Community). License: LGPL-3.</p>
+            <p>Author: Mohamed Ali Abohsan.
+               Source and documentation: <a href="https://github.com/DevMohamedAli/odoo17-partner-name-tracking">github.com/DevMohamedAli/odoo17-partner-name-tracking</a></p>
+        </div>
+    </div>
+</section>
